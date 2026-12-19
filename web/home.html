@@ -1,0 +1,56 @@
+<section id="gt" aria-label="금빛 타워 철거">
+  <div class="gt-art" aria-hidden="true">
+    <img class="gt-night" alt="" src="tower/night.jpg">
+    <div class="gt-shade"></div>
+    <div class="gt-portrait"><img alt="" src="tower/hero.jpg"></div>
+    <div class="gt-shadow"></div>
+    <div id="gt-embers"></div>
+  </div>
+  <h1><img alt="금빛 타워 철거" src="tower/wordmark.png"></h1>
+  <div class="gt-actions">
+    <button id="gt-go" type="button" disabled aria-label="게임 시작">
+      <img alt="게임 시작" src="tower/start.png">
+      <svg aria-hidden="true" viewBox="0 0 26 30" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"><path d="M2 2l9 13-9 13" opacity=".6"/><path d="M13 2l9 13-9 13"/></svg>
+    </button>
+    <div id="gt-wait" role="status">
+      <div><span id="gt-status">브라우저 확인 중</span><span id="gt-percent"></span></div>
+      <div class="gt-rail"><div id="gt-fill"></div></div>
+    </div>
+    <div class="gt-note">게임 시작 시 <button type="button" data-gt-open="gt-terms">이용 약관</button>에 동의합니다.</div>
+  </div>
+  <footer>
+    <span>v0.5.0</span>
+    <button type="button" data-gt-open="gt-keys"><svg viewBox="0 0 24 18" aria-hidden="true"><rect x="1" y="2" width="22" height="14" rx="2"/><path d="M4 6h2m2 0h2m2 0h2m2 0h3M4 9h2m2 0h2m2 0h2m2 0h3M7 12h10"/></svg>조작법</button>
+    <button type="button" id="gt-expand"><svg viewBox="0 0 24 20" aria-hidden="true"><path d="M2 7V2h6m8 0h6v5m0 6v5h-6m-8 0H2v-5"/></svg><span>전체 화면</span></button>
+  </footer>
+  <dialog id="gt-keys" aria-labelledby="gt-controls">
+    <h2 id="gt-controls">조작법</h2>
+    <dl>
+      <dt>W A S D</dt><dd>이동</dd>
+      <dt>마우스</dt><dd>시점 회전</dd>
+      <dt>좌클릭 / 우클릭</dt><dd>발사 또는 통 던지기 / 조준</dd>
+      <dt>Space</dt><dd>점프, 공중에서 한 번 더 누르면 2단 점프</dd>
+      <dt>Shift / R</dt><dd>구르기 / 재장전</dd>
+      <dt>E</dt><dd>상호작용, 견인 장갑 사용</dd>
+      <dt>휠 클릭</dt><dd>어깨 시점 전환</dd>
+      <dt>F</dt><dd>전체 화면 전환</dd>
+      <dt>P / F1</dt><dd>일시 정지 / 도움말</dd>
+    </dl>
+    <p>마우스가 풀리면 게임 화면을 클릭하세요. 발파 단계에서는 창밖의 철구를 조준하고 E를 누르세요.</p>
+    <form method="dialog"><button type="submit">닫기</button></form>
+  </dialog>
+  <dialog id="gt-terms" aria-labelledby="gt-license">
+    <h2 id="gt-license">게임 이용 약관</h2>
+    <p>금빛 타워 철거는 무료로 플레이할 수 있습니다. 게임과 포함된 기술의 실행에 필요한 범위에서만 사용, 복제, 표시 및 공개 실행을 허용합니다.</p>
+    <p>Unreal® Engine 등 라이선스 기술은 이 게임에 결합된 실행 코드 형태로만 사용할 수 있습니다. 해당 기술을 분리하거나 다른 프로젝트, 제품 또는 서비스에 포함할 수 없습니다.</p>
+    <p>법률상 허용되는 최대 범위에서 개발자와 라이선스 제공자는 게임에 포함된 라이선스 기술에 관한 모든 명시적 또는 묵시적 진술, 보증, 조건 및 책임을 배제합니다. 관련 법률이 보장하는 이용자의 권리는 그대로 유지됩니다.</p>
+    <p class="gt-credit" lang="en">Gold Tower Demolition uses Unreal® Engine. Unreal® is a trademark or registered trademark of Epic Games, Inc. in the United States of America and elsewhere.<br>Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.</p>
+    <form method="dialog"><button type="submit">닫기</button></form>
+  </dialog>
+</section>
+<div id="gt-film" hidden>
+  <video id="gt-video" preload="none" playsinline disablepictureinpicture aria-label="야간 철거 임무"></video>
+  <button type="button" id="gt-skip">클릭 또는 Space　건너뛰기</button>
+</div>
+<div id="gt-capture" role="status" hidden>게임 화면을 클릭하면 마우스로 시점을 움직일 수 있습니다.</div>
+<script src="tower/launch.js"></script>

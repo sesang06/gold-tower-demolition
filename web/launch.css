@@ -1,0 +1,70 @@
+#gt,#gt-film,#gt-capture {
+  font: 500 clamp(13px,1.4vw,20px)/1.5 "Malgun Gothic","Apple SD Gothic Neo",sans-serif;
+  color:#fffaf0;
+  letter-spacing: -.02em;
+  -webkit-tap-highlight-color: transparent;
+}
+#gt[hidden],#gt *[hidden],#gt-film[hidden],#gt-capture[hidden]{display:none!important}
+#gt,#gt-film{position:fixed;inset:0;z-index:12;isolation:isolate;overflow:hidden;background:#06111e;user-select:none}
+#gt{--span:min(100vw,177.78vh);--center:71.5%;--unit:min(1vw,1.7778vh);--hero:max(179.2vh,88.7vw);--sky:max(177.778vh,94vw)}
+#gt button,#gt-film button{appearance:none;background:none;border:none;border-radius:0;font:inherit;color:inherit;cursor:pointer;padding:0;min-height:0;outline-offset:5px;box-shadow:none;letter-spacing:inherit}
+#gt button:focus-visible,#gt-film button:focus-visible{outline:2px solid #ffd877}
+#gt button:hover,#gt-film button:hover{color:#ffc332}
+#gt .gt-art,#gt .gt-art>div{position:absolute;inset:0;pointer-events:none}
+#gt .gt-night{position:absolute;top:50%;transform:translateY(-50%);width:var(--sky);height:auto;max-width:none;left:clamp(calc(100vw - var(--sky)),calc(70vw - var(--sky) * .435),31vw)}
+#gt .gt-shade{background:linear-gradient(#06132435,#061324a1 24%,#061324c7 66%,#06132464 85%,#061324ed)}
+#gt .gt-portrait{mask-image:linear-gradient(90deg,black 37%,rgba(0,0,0,.86) 42%,rgba(0,0,0,.18) 53%,transparent 59%);-webkit-mask-image:linear-gradient(90deg,black 37%,rgba(0,0,0,.86) 42%,rgba(0,0,0,.18) 53%,transparent 59%)}
+#gt .gt-portrait img{position:absolute;top:0;left:min(0px,calc(25.8vw - var(--hero) * .354));width:var(--hero);height:auto;max-width:none;transform-origin:35% 45%;animation:gt-breathe 13s ease-in-out infinite alternate}
+#gt .gt-shadow{background:linear-gradient(transparent 72%,#0613241f 78%,#061324d9)}
+#gt-embers i{position:absolute;width:1px;height:calc(var(--unit)*.39);background:#fdad48;bottom:-2%;animation:gt-ember 14s linear infinite;opacity:0}
+@keyframes gt-breathe{to{transform:scale(1.011)}}
+@keyframes gt-ember{0%{transform:translate(0,0) rotate(24deg)}45%{opacity:.85}100%{transform:translate(3vw,-55vh) rotate(24deg);opacity:0}}
+#gt h1{margin:0;position:absolute;width:calc(42.4 * var(--unit));left:var(--center);top:42.7%;transform:translate(-50%,-50%);filter:drop-shadow(0 .35vh 0 #000b);line-height:0}
+#gt h1 img{display:block;width:100%;height:auto}
+#gt .gt-actions{position:absolute;left:var(--center);top:calc(62.7% - 2.85 * var(--unit));width:calc(23 * var(--unit));transform:translateX(-50%);text-align:center}
+#gt #gt-go,#gt-wait{width:100%;height:calc(5.7 * var(--unit));box-sizing:border-box}
+#gt #gt-go{position:relative;display:flex;align-items:center;justify-content:center;isolation:isolate;color:#061526;filter:drop-shadow(0 .3vh 0 #6d390a);transition:transform .1s}
+#gt #gt-go:disabled{display:none}
+#gt-go::before{content:"";position:absolute;inset:0;background:#ffc131;clip-path:polygon(4.5% 0,100% 0,95.5% 100%,0 100%);transition:background .18s;z-index:-1}
+#gt-go:hover::before,#gt-go:focus-visible::before{background:#ffe684}
+#gt-go:active::before{background:#efa429}
+#gt #gt-go:active{transform:translateY(.3vh)}
+#gt-go img{height:38%;width:auto;position:relative;right:2.3%}
+#gt-go svg{position:absolute;right:14%;width:auto;height:33%;transition:transform .16s}
+#gt-go:hover svg{transform:translateX(15%)}
+#gt-wait{display:flex;flex-direction:column;justify-content:center;gap:calc(.75 * var(--unit));font-size:clamp(12px,calc(1.24 * var(--unit)),24px);font-weight:bold;text-shadow:0 1px 4px #001}
+#gt-wait>div:first-child{display:flex;justify-content:space-between;align-items:baseline;white-space:nowrap}
+#gt-percent{font-variant-numeric:tabular-nums;color:#ffc131}
+#gt .gt-rail{height:max(4px,calc(.4 * var(--unit)));background:#ffffff35;transform:skewX(-12deg);overflow:hidden}
+#gt-fill{height:100%;width:100%;transform-origin:0 50%;transform:scaleX(0);transition:transform .5s;background:#ffc131}
+#gt .gt-note{margin:2vh -5vw 0;font-size:clamp(11px,calc(1.07 * var(--unit)),18px);white-space:nowrap;color:#d0d7e1;text-shadow:0 1px 3px #000}
+#gt .gt-note button{text-decoration:underline;text-underline-offset:.24em;color:#fff}
+#gt footer{position:absolute;left:3.3%;right:3.3%;bottom:3.6%;display:flex;align-items:center;gap:clamp(16px,2.5vw,45px);font-size:clamp(12px,calc(1.16 * var(--unit)),20px);font-weight:600;color:#e1e7ec}
+#gt footer>span{margin-right:auto;color:#c2cbd3;font-variant-numeric:tabular-nums}
+#gt footer button{display:inline-flex;align-items:center;gap:.5em}
+#gt footer svg{height:1em;stroke:currentColor;stroke-width:2;fill:none}
+#gt dialog{background:#0d1b2b;color:#e8edf1;border:none;border-top:4px solid #ffc131;padding:clamp(18px,4vw,44px);width:min(86vw,610px);max-height:85vh;max-width:94vw;box-sizing:border-box;overflow:auto;overscroll-behavior:contain;line-height:1.65;text-align:left;user-select:text;font-size:clamp(13px,1.3vw,17px);word-break:keep-all;overflow-wrap:anywhere}
+#gt dialog::backdrop{background:#030b16ce}
+#gt dialog h2{margin:0 0 .85em;color:#ffc131;font-size:1.5em}
+#gt dialog dl{display:grid;grid-template-columns:34% 1fr;gap:.5em .7em}
+#gt dialog dt{color:#ffda80;font-weight:700}
+#gt dialog dd{margin:0}
+#gt dialog .gt-credit{font-size:.84em;color:#bcc8d3;word-break:normal}
+#gt dialog form{text-align:right;margin-top:1.4em}
+#gt dialog form button{background:#ffc131;color:#091525;font-weight:800;padding:.44em 1.6em}
+#gt dialog form button:hover{background:#ffe888}
+#gt-film{background:black}
+#gt-video{display:block;width:100%;height:100%;object-fit:contain}
+#gt-film #gt-skip,#gt-capture{position:fixed;background:#030b17df;color:#fff;padding:.5em .91em;border-radius:.28em;font-size:clamp(12px,1.24vw,20px)}
+#gt-film #gt-skip{bottom:4%;right:3%}
+#gt-capture{z-index:10;bottom:12%;left:50%;transform:translateX(-50%);pointer-events:none;text-align:center;white-space:nowrap}
+@media (max-aspect-ratio:6/5) {
+  #gt{--center:50%;--unit:min(1.75vw,1.6vh);--hero:max(118vh,145vw)}
+  #gt .gt-night{left:calc(50vw - var(--sky) * .45)}
+  #gt .gt-portrait{mask-image:linear-gradient(black 32%,transparent 62%);-webkit-mask-image:linear-gradient(black 32%,transparent 62%)}
+  #gt .gt-portrait img{left:calc(48.3vw - var(--hero) * .354)}
+  #gt h1{top:60%}
+  #gt .gt-actions{top:calc(78% - 2.85 * var(--unit))}
+  #gt-capture{white-space:normal;width:80%}
+}
+@media (prefers-reduced-motion:reduce){#gt *,#gt *::before{animation:none!important;transition:none!important}}
