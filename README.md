@@ -6,15 +6,21 @@
 
 첫 출근입니다. 오늘 할 일은 2층짜리 건물을 철거하는 것. 승강기는 고장 났고 복도 끝에는 빨간 드럼통이 하나 있습니다. 길을 뚫고 하역장을 지나 2층의 거대 로봇을 멈추세요.
 
-**[무료 웹판 받기](https://github.com/sesang06/gold-tower-demolition/releases/tag/v0.5.0)**
+**[itch.io에서 무료로 플레이](https://sesang06.itch.io/gold-tower-demolition)**
 
-## PC에서 실행하기
+PC에서 **Run game → 게임 시작**을 누르세요. 로그인이나 결제 없이 브라우저에서 실행됩니다. 오프닝은 클릭이나 Space로 건너뛸 수 있습니다. 첫 실행은 게임 데이터 약 400MB를 준비하므로 인터넷 속도에 따라 시간이 걸립니다.
+
+## 실행 환경
 
 WebGPU를 지원하는 최신 Chrome 또는 Edge와 마우스, 키보드가 필요합니다. 모바일 터치 조작은 지원하지 않습니다. 총격, 폭발과 빠르게 번쩍이는 장면이 있습니다.
 
+앱 내 브라우저에서는 위 링크를 복사해 PC용 Chrome이나 Edge에서 여세요. SharedArrayBuffer 오류가 생기면 다른 브라우저나 아래의 ZIP 실행기를 이용하세요. WebGPU 오류의 경우 그래픽 가속이 켜져 있는지 확인하세요.
+
+## ZIP으로 직접 실행하기
+
 1. [릴리스](https://github.com/sesang06/gold-tower-demolition/releases/tag/v0.5.0)의 **GoldTower-Demolition-0.5.0-Web.zip**과 **play.py**를 같은 폴더에 받으세요. 게임 파일은 약 294MB입니다. 압축은 그대로 두세요.
 2. Python 3.10 이상이 설치된 PC에서 해당 폴더를 열고 터미널에서 `py play.py`를 실행하세요. macOS와 Linux의 명령은 `python3 play.py`입니다. Windows에서 테스트했습니다.
-3. 브라우저에 노란 **게임 시작** 버튼이 나타나면 클릭하세요. 오프닝은 클릭이나 Space로 건너뛸 수 있습니다. 게임을 마친 후 터미널에서 Ctrl+C로 종료하세요.
+3. 브라우저에 노란 **게임 시작** 버튼이 나타나면 클릭하세요. 게임을 마친 후 터미널에서 Ctrl+C로 종료하세요.
 
 [실행기](play.py)는 ZIP의 SHA-256을 확인하고 브라우저용 게임을 이 컴퓨터의 `127.0.0.1`에서 제공합니다. 추가 Python 패키지는 필요하지 않습니다. 기본 브라우저에서 화면이 열리지 않으면 터미널에 표시된 주소를 Chrome이나 Edge로 열어 주세요. 다른 앱이 기본 포트를 사용 중이면 `py play.py --port 8561`로 바꿀 수 있습니다.
 
